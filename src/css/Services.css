@@ -1,0 +1,659 @@
+/* Services Page Styles */
+.services-page-container {
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.services-hero-section {
+  position: relative;
+  padding: 100px 0 80px;
+  color: white;
+  overflow: hidden;
+}
+
+.services-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.services-badge {
+  background: rgba(255, 107, 53, 0.2);
+  border: 1px solid rgba(255, 107, 53, 0.3);
+  color: #FF6B35;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.services-title {
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+  background: linear-gradient(135deg, #ffffff 0%, #e0e0e0 100%);
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent;
+}
+
+.services-subtitle {
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+  opacity: 0.9;
+}
+
+.services-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  text-align: left;
+  animation: fadeIn 0.8s ease-out 0.6s both;
+}
+
+.hero-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.hero-stat-item:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Floating Shapes */
+.services-shape-1,
+.services-shape-2 {
+  position: absolute;
+  border-radius: 50%;
+  background: '';
+  animation: float 20s infinite ease-in-out;
+}
+
+.services-shape-1 {
+  width: 300px;
+  height: 300px;
+  top: -150px;
+  right: -100px;
+}
+
+.services-shape-2 {
+  width: 200px;
+  height: 200px;
+  bottom: -100px;
+  left: -50px;
+  animation-delay: -10s;
+}
+
+/* Categories Section */
+.categories-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.category-tabs {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.category-tabs .MuiTab-root {
+  padding: 16px 24px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.category-tabs .MuiTab-root:hover {
+  background: rgba(0, 140, 158, 0.05);
+}
+
+.category-tabs .Mui-selected {
+  color: #008C9E;
+  background: rgba(158, 47, 0, 0.1);
+}
+
+.all-services-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.service-detail-card {
+  height: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+     background: rgb(236, 101, 11);
+
+  cursor: pointer;
+}
+
+.service-detail-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.service-image-container {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.service-main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+/* Services.css */
+.services-page-container {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Gallery alignment styles */
+.galleries-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.commercial-gallery-section,
+.renovation-gallery-section,
+.residential-gallery-section,
+.newProject-gallery-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Center all gallery content */
+.MuiContainer-root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Center grid items */
+.MuiGrid-container {
+  justify-content: center;
+}
+
+/* Center individual grid items */
+.MuiGrid-item {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Center card content */
+.MuiCard-root {
+  margin: 0 auto;
+}
+
+/* Center modal content */
+.MuiModal-root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive gallery grid */
+@media (max-width: 600px) {
+  .MuiGrid-item {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .gallery-section {
+    padding: 2rem 1rem;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 960px) {
+  .MuiGrid-item {
+    width: 50%;
+    max-width: 280px;
+  }
+}
+
+@media (min-width: 960px) and (max-width: 1280px) {
+  .MuiGrid-item {
+    width: 33.333%;
+    max-width: 300px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .MuiGrid-item {
+    width: 25%;
+    max-width: 300px;
+  }
+}
+
+/* Ensure gallery cards are centered */
+.service-detail-card,
+.popular-service-card,
+.related-project-card {
+  margin: 0 auto;
+}
+
+/* Gallery image hover effects */
+.gallery-image {
+  transition: transform 0.5s ease;
+}
+
+.gallery-card:hover .gallery-image {
+  transform: scale(1.05);
+}
+
+/* Section alignment */
+.section-title,
+.section-subtitle {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Button centering */
+.cta-button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Grid centering for all sections */
+.services-grid-container {
+  display: flex;
+  justify-content: center;
+}
+
+/* Loading animation */
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Gallery modal styles */
+.gallery-modal-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .services-hero-content {
+    text-align: center;
+  }
+  
+  .services-hero-stats {
+    justify-content: center;
+  }
+}
+
+/* Highlight service when scrolled to */
+.highlight-service {
+  animation: highlightPulse 3s ease-in-out;
+  border: 2px solid #FF6B35 !important;
+  box-shadow: 0 0 20px rgba(255, 107, 53, 0.3) !important;
+}
+
+@keyframes highlightPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 107, 53, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(255, 107, 53, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 107, 53, 0);
+  }
+}
+
+/* Make all section headers centered */
+.services-hero-content,
+.categories-section,
+.all-services-section,
+.popular-services-section,
+.service-process-section,
+.benefits-section,
+.related-projects-section,
+.service-cta-section {
+  text-align: center;
+}
+
+.services-hero-content .MuiGrid-container,
+.categories-section .MuiContainer-root,
+.all-services-section .MuiContainer-root,
+.popular-services-section .MuiContainer-root,
+.service-process-section .MuiContainer-root,
+.benefits-section .MuiContainer-root,
+.related-projects-section .MuiContainer-root,
+.service-cta-section .MuiContainer-root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.service-detail-card:hover .service-main-image {
+  transform: scale(1.05);
+}
+
+.service-category-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+}
+
+.service-popular-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+.service-detail-content {
+  padding: 24px;
+}
+
+.service-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  gap: 10px;
+}
+
+/* Popular Services */
+.popular-services-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.popular-service-card {
+  height: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  background: white;
+}
+
+.popular-service-card:hover {
+  transform: translateY(-5px);
+}
+
+.popular-service-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 24px 24px 0;
+  margin-bottom: 16px;
+}
+
+.popular-service-stats {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 16px;
+  background: rgba(0, 140, 158, 0.05);
+  border-radius: 12px;
+  margin-top: 16px;
+}
+
+.stat-item {
+  text-align: center;
+}
+.galleries-section{
+   background-color: #b77446 !important;
+}
+
+.service-process-section {
+  padding: 80px 0;
+  background: transparent;
+}
+
+.service-process-step {
+  text-align: center;
+  padding: 30px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  height: 100%;
+}
+
+.service-process-step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.step-number {
+  font-size: 48px;
+  font-weight: 800;
+  color: rgba(0, 140, 158, 0.1);
+  margin-bottom: 16px;
+  line-height: 1;
+}
+
+.step-icon {
+  margin-bottom: 20px;
+}
+
+.benefits-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.benefit-point {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.benefit-point:hover {
+  transform: translateX(5px);
+}
+
+.benefits-image-container {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.benefits-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.related-projects-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.related-project-card {
+  height: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.related-project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.project-image-container {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.project-category {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+}
+
+.project-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+
+/* FAQ Section */
+.service-faq-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.service-faq-section .MuiAccordion-root {
+  border-radius: 12px !important;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.service-faq-section .MuiAccordion-root:before {
+  display: none;
+}
+
+.service-faq-section .MuiAccordionSummary-root {
+  padding: 20px 24px;
+}
+
+.service-faq-section .MuiAccordionDetails-root {
+  padding: 0 24px 20px;
+}
+
+/* CTA Section */
+.service-cta-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #637fa5 30%, #0A1931 80%);
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-cta-section .cta-content {
+  position: relative;
+  z-index: 2;
+}
+
+.service-cta-section .cta-icon {
+  margin-bottom: 30px;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-20px) rotate(120deg);
+  }
+  66% {
+    transform: translateY(20px) rotate(240deg);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .services-hero-section {
+    padding: 60px 0 40px;
+  }
+  
+  .hero-stat-item {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+  
+  .section-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .service-faq-section .MuiAccordionSummary-root {
+    padding: 16px;
+  }
+  
+  .benefit-point {
+    flex-direction: column;
+    text-align: center;
+  }
+}
